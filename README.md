@@ -1,4 +1,4 @@
-# Beyond-the-Red
+
 # Project Beyond the Red
 ### Exploring Menstrual Restrictions, Social Exclusion & Dignity in India
 
